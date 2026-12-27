@@ -1,0 +1,12 @@
+{
+  "name": "review-lens-marketplace",
+  "description": "Review Lens: read a diff as a map, a story and a briefing.",
+  "owner": { "name": "Digital Craft Workshop" },
+  "plugins": [
+    {
+      "name": "review-lens",
+      "source": "./",
+      "description": "Turn a diff written by AI into a map, a story and a briefing with questions, so you understand it before you approve it."
+    }
+  ]
+}
