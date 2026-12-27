@@ -4,6 +4,8 @@
   "version": "0.1.0",
   "description": "Turn a diff written by AI into a map, a story and a briefing with questions, so you understand it before you approve it.",
   "author": { "name": "Digital Craft Workshop" },
+  "license": "MIT",
+  "repository": "https://github.com/DannyRusnok/review-lens-plugin",
   "keywords": ["code-review", "diff", "pull-request", "visualization", "comprehension"],
   "network": { "hosts": ["cdnjs.cloudflare.com"] }
 }

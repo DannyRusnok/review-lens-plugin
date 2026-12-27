@@ -75,7 +75,7 @@ The same run also writes a `.md` file with Mermaid diagrams, a `.tour` file for 
 
 ## License
 
-Not decided yet. `LICENSE.proposed` holds the MIT text as a proposal; until it is confirmed, no license is granted.
+[MIT](LICENSE).
 
 highlight.js is loaded from a CDN and not included here. It is BSD-3-Clause licensed.
 
